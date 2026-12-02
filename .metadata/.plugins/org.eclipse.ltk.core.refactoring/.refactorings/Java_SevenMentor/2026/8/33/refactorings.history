@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename compilation unit &apos;Collections.Queuee.java&apos; to &apos;Priority_Queue.java&apos;&#x0D;&#x0A;- Original project: &apos;Java_SevenMentor&apos;&#x0D;&#x0A;- Original element: &apos;Collections.Queuee.java&apos;&#x0D;&#x0A;- Renamed element: &apos;Collections.Priority_Queue.java&apos;" description="Rename compilation unit &apos;Queuee.java&apos;" flags="2" id="org.eclipse.jdt.ui.rename.compilationunit" input="/src&lt;Collections{Queuee.java" name="Priority_Queue.java" references="false" stamp="1786810423190" version="1.0"/>
+</session>

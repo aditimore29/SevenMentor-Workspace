@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Copy 3 elements to &apos;Sevenmentor_TestNG/src/OrangHrmPrac&apos;&#x0D;&#x0A;- Original project: &apos;Selenium_SevenMentor&apos;&#x0D;&#x0A;- Destination element: &apos;Sevenmentor_TestNG/src/OrangHrmPrac&apos;&#x0D;&#x0A;- Original elements:&#x0D;&#x0A;     SeleniumPOMFramework.OrangeLoginPage.java&#x0D;&#x0A;     SeleniumPOMFramework.OrangeDashboard.java&#x0D;&#x0A;     SeleniumPOMFramework.OrangeTestCaseMainClass.java" description="Copy compilation units" destination="=Sevenmentor_TestNG/src&lt;OrangHrmPrac" element1="/src&lt;SeleniumPOMFramework{OrangeLoginPage.java" element2="/src&lt;SeleniumPOMFramework{OrangeDashboard.java" element3="/src&lt;SeleniumPOMFramework{OrangeTestCaseMainClass.java" files="0" flags="589830" folders="0" id="org.eclipse.jdt.ui.copy" policy="org.eclipse.jdt.ui.copyResources" stamp="1789750479489" units="3" version="1.0"/>
+</session>

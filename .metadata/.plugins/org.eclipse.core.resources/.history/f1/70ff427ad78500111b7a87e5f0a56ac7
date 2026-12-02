@@ -1,0 +1,14 @@
+package Mock_Prac;
+
+public class Static_Method {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		M1();
+	}
+	public static int M1() {
+		int a=20,b=30,c=a+b;
+	 return c;
+	}
+
+}

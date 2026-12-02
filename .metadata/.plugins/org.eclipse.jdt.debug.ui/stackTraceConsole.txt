@@ -1,0 +1,20 @@
+io.cucumber.junit.UndefinedStepException: The step 'User launch portal of neostox with url \\\"(.*)\\\"$' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("User launch portal of neostox with url \\\\\\\"\\(.*)\\\\\\\"$")
+public void user_launch_portal_of_neostox_with_url_$() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("User add the phone number as \\{string} & click on signin button")
+public void user_add_the_phone_number_as_click_on_signin_button() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("User add the password as \\{string} & click on signin button")
+public void user_add_the_password_as_click_on_signin_button() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+

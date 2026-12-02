@@ -1,0 +1,10 @@
+package Basic_Program;
+
+public class Parametrized_Meth {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

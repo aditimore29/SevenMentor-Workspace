@@ -1,0 +1,32 @@
+package src;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.testng.annotations.Test;
+
+public class NeoSoftMainTestClass {
+  @Test
+  public void f() throws InterruptedException {
+	  WebDriver driver=new ChromeDriver();
+		driver.manage().window().maximize();
+		driver.get("https://neostox.com/account/sign-in");
+		
+		NeoSoftLoginPage login=new NeoSoftLoginPage(driver);
+		login.EnterMobileNumber();
+		login.EnterConButton();
+		
+		NeosoftPinPage pin=new NeosoftPinPage(driver);
+		pin.Enterpin();
+		pin.ClickContinueBtn();
+		
+		NeoSoftPopUpHandling popup=new NeoSoftPopUpHandling(driver);
+		popup.ClosePopup();
+		popup.clickondropdown();
+		popup.ClickonLogout();
+		popup.TextValidation();
+		
+		driver.close();
+
+  }
+  
+  
+}

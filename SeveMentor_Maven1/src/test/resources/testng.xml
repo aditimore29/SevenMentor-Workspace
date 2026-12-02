@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite" parallel ="tests">
+  <test thread-count="5" name="Serial_Parallel_Execution_Chrome">
+    <classes>
+      <class name="Serial_Parallel_Execution.Serial_Parallel_Execution_Chrome"/>
+    </classes>
+  </test> <!-- Test -->
+  
+  <test thread-count="5" name="Serial_Parallel_Execution_InternetExplorer">
+    <classes>
+      <class name="Serial_Parallel_Execution.Serial_Parallel_Execution_InternetExplorer"/>
+    </classes>
+  </test> <!-- Test -->
+  
+  <test thread-count="5" name="Serial_Parallel_Execution.Serial_Parallel_Execution_Firefox">
+    <classes>
+      <class name="Serial_Parallel_Execution.Serial_Parallel_Execution_Firefox"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

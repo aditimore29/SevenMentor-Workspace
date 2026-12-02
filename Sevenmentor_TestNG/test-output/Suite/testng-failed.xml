@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite parallel="tests" name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" parallel="tests" name="Serial_Parallel_Execution_InternetExplorer(failed)">
+    <classes>
+      <class name="Serial_Parallel_Execution.Serial_Parallel_Execution_InternetExplorer">
+        <methods>
+          <include name="f"/>
+        </methods>
+      </class> <!-- Serial_Parallel_Execution.Serial_Parallel_Execution_InternetExplorer -->
+    </classes>
+  </test> <!-- Serial_Parallel_Execution_InternetExplorer(failed) -->
+</suite> <!-- Failed suite [Suite] -->

@@ -1,0 +1,10 @@
+package Mock_Prac;
+
+public class Static_NonStatic_Meth {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

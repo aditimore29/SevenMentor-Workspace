@@ -1,0 +1,19 @@
+package Collections;
+
+import java.util.ArrayList;
+
+public class ArraysListStudy {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		ArrayList<Object> al=new ArrayList<Object>();
+		al.add("pune");
+		al.add("satara");
+		al.add(1);
+		al.add(7);
+		al.add("jalgaon");
+		
+		System.out.println(al);
+	}
+
+}

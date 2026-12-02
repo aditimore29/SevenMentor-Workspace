@@ -1,0 +1,24 @@
+package Mock_Prac;
+
+public class Static_Method {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		System.out.println(M1());
+		Static_Method sm=new Static_Method();
+	
+		System.out.println(sm.sub());
+		
+		
+	}
+	public static int M1() {
+		int a=20,b=30,c=a+b;
+	 return c;
+	
+	}
+	
+	public int sub() {
+		int x=50,y=42,c=x-y;
+		return c;
+	}
+	}

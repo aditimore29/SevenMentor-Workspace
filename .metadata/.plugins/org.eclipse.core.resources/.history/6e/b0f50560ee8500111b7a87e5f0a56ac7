@@ -1,0 +1,21 @@
+package Mock_Prac;
+
+public class Child1 extends Parent1{
+
+	public static void main(String[] args) {
+
+		Parent1.printSal(3000);
+		Child1 ch=new Child1();
+		ch.printName("shankar");
+	}
+	
+	public Child1() {
+		// TODO Auto-generated constructor stub
+		System.out.println("Child1 contructor");
+	}
+	
+	public Child1(int no) {
+		System.out.println("Parametrised contructor");
+	}
+
+}

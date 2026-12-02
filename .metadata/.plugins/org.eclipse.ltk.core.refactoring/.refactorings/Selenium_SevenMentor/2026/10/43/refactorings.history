@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;Popup_Handling.Hidden_Popup&apos; to &apos;Hidden_Division_Popup&apos;&#x0D;&#x0A;- Original project: &apos;Selenium_SevenMentor&apos;&#x0D;&#x0A;- Original element: &apos;Popup_Handling.Hidden_Popup&apos;&#x0D;&#x0A;- Renamed element: &apos;Popup_Handling.Hidden_Division_Popup&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;Hidden_Popup&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src&lt;Popup_Handling{Hidden_Popup.java[Hidden_Popup" matchStrategy="1" name="Hidden_Division_Popup" qualified="false" references="true" similarDeclarations="false" stamp="1792574345180" textual="true" version="1.0"/>
+</session>

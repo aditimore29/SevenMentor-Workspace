@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;PracticeSet.Scrolling&apos; to &apos;Facebook_page&apos;&#x0D;&#x0A;- Original project: &apos;Selenium_SevenMentor&apos;&#x0D;&#x0A;- Original element: &apos;PracticeSet.Scrolling&apos;&#x0D;&#x0A;- Renamed element: &apos;PracticeSet.Facebook_page&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;Scrolling&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src&lt;PracticeSet{Scrolling.java[Scrolling" matchStrategy="1" name="Facebook_page" qualified="false" references="true" similarDeclarations="false" stamp="1786268499615" textual="true" version="1.0"/>
+</session>

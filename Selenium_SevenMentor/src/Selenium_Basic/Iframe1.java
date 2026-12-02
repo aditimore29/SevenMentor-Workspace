@@ -1,0 +1,36 @@
+package Selenium_Basic;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.support.ui.Select;
+
+public class Iframe1 {
+
+    public static void main(String[] args) throws InterruptedException {
+    
+        WebDriver driver = new ChromeDriver();
+        driver.manage().window().maximize();
+        
+        driver.get("https://www.letskodeit.com/practice");
+        Thread.sleep(1000);
+    //    driver.switchTo().frame("courses-iframe");//id
+        //driver.switchTo().frame("iframe-name");//name
+        //driver.switchTo().frame(0);//index
+        WebElement frame1 = driver.findElement(By.xpath("//iframe[@name='iframe-name']"));
+        driver.switchTo().frame(frame1);
+        Thread.sleep(1000);
+    WebElement dd = driver.findElement(By.xpath("//select[@name='categories']"));
+
+    Select s = new Select(dd);
+    
+    s.selectByIndex(3);
+    Thread.sleep(1000);
+    //driver.switchTo().defaultContent();
+    driver.switchTo().parentFrame();
+    driver.findElement(By.id("benzradio")).click();
+    driver.close();
+    }
+
+}

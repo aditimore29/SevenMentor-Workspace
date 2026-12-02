@@ -1,0 +1,11 @@
+package Basic_Program;
+
+public class Parametrized_meth2 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+		Parametrized_Meth.getinfo("Pooja", "ABC", 40021, 7836833);
+	}
+
+}

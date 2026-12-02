@@ -1,0 +1,28 @@
+package Popup_Handling;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+public class Hidden_Popup {
+
+	public static void main(String[] args) throws InterruptedException {
+		// TODO Auto-generated method stub
+
+		WebDriver driver=new ChromeDriver();
+		driver.manage().window().maximize();
+		driver.get("https://neostox.com/");
+		driver.findElement(By.xpath("//input[@id=\"txt_mobilenumber\"]")).sendKeys("9766367199");
+		driver.findElement(By.xpath("//button[@id=\"frmsubmit\"]")).click();
+		driver.findElement(By.xpath("//input[@type='password']")).sendKeys("1234");
+		driver.findElement(By.xpath("//button[@type=\"submit\"]")).click();
+		Thread.sleep(12000);
+		System.out.println("First Popup");
+		driver.findElement(By.xpath("//a[contains(text(),\"OK\")]")).click();
+		Thread.sleep(8000);
+		System.out.println("Second Popup");
+		driver.findElement(By.xpath("//a[contains(text(),\"Ok\")]")).click();
+		driver.close();
+	}
+
+}

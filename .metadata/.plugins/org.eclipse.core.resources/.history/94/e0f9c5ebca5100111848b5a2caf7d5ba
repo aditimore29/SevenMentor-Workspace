@@ -1,0 +1,14 @@
+package Conditional_Statements;
+
+public class else_if_state {
+	public static void main(String[] args) {
+		String signal ="Green";
+		if(signal=="Red") {
+			System.out.println("You should stop");
+		} else if(signal=="Yellow") {
+			System.out.println("You should ready to drive");
+		} else if(signal=="Green") {
+			System.out.println("You can go");
+		}
+	}
+}
